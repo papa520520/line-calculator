@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>簡易計算工具</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont;
+      padding: 20px;
+      background: #f7f7f7;
+    }
+    .box {
+      max-width: 360px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,.1);
+    }
+    input, button {
+      width: 100%;
+      font-size: 16px;
+      padding: 10px;
+      margin-top: 10px;
+    }
+    button {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 6px;
+    }
+    .result {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>試算工具</h2>
+
+    <label>輸入數字</label>
+    <input type="number" id="num">
+
+    <button onclick="calc()">計算</button>
+
+    <div class="result" id="result">結果：—</div>
+  </div>
+
+  <script>
+    function calc() {
+      const n = Number(document.getElementById("num").value);
+      const result = n * 2; // ← 這裡改成你的公式
+      document.getElementById("result").innerText = "結果：" + result;
+    }
+  </script>
+
+</body>
+</html>
